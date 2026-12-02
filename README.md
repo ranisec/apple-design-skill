@@ -1,3 +1,7 @@
+> **안전 구성 포크 안내**
+> 이 저장소는 [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill)의 포크로, 보안 검토(코드 전수 확인 + 위원회 교차검증, 판정: 조건부 안전)를 거쳐 **실행 스크립트 `scripts/pull-hig.mjs`를 제거하고 마크다운 참고 자료만 유지**한 구성입니다.
+> 갱신 시에는 원본의 커밋 이력을 먼저 확인하고, 실행 파일을 다시 들이지 않는 것을 원칙으로 합니다.
+
 # Apple Design Skill
 
 An AI design reviewer grounded in Apple's Human Interface Guidelines, packaged as an agent skill.
